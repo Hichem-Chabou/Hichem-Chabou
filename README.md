@@ -1,43 +1,7 @@
 # Hello 👋 I'm Hichem!
 
-I’m a Full Stack Developer specializing in Front End who is always eager to learn something new. I am experienced in building responsive websites and web apps using Javascript and React.  
+I’m a Front End Developer who is always eager to learn something new. I am experienced in building responsive no slop websites and web apps.  
 I’m looking to expand my portfolio and collaborate on something new.  
-
-## My skill set:  
-### Front-End:   
-<p>
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/html5.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/css3.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/sass.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/javascript.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/jquery.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/react.svg" height="auto" width="40">
-</p>  
-
-### Back-End:   
-<p>
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/node.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/php.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/laravel.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/mysql.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/postgresql.svg" height="auto" width="40">
-</p>  
-
-### Design:   
-<p>
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/photoshop.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/illustrator.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/XD.svg" height="auto" width="40">
-</p>
-
-### Tools:   
-<p>
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/git.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/github.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/npm.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/gulp.svg" height="auto" width="40">
-<img src="https://raw.githubusercontent.com/Hichem-Chabou/Hichem-Chabou/master/assets/wordpress.svg" height="auto" width="40">
-</p>  
 
 ## :star: My hobbies are:  
 - Playing video games :video_game:
